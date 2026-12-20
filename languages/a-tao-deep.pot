@@ -1,0 +1,441 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: A Tao Deep 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/a-tao-deep\n"
+"POT-Creation-Date: 2026-12-09 12:10+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: a-tao-deep\n"
+
+#: a-tao-deep.php:56
+msgid "Fishes should not be taken from the deep."
+msgstr ""
+
+#: a-tao-deep.php:60
+msgid "Let him keep his mouth closed, and shut up the portals."
+msgstr ""
+
+#: a-tao-deep.php:64
+msgid "It is on their empty hollowness that their use depends."
+msgstr ""
+
+#: a-tao-deep.php:97
+msgid "font"
+msgstr ""
+
+#: a-tao-deep.php:98
+msgid "style"
+msgstr ""
+
+#: a-tao-deep.php:99
+msgid "script"
+msgstr ""
+
+#: a-tao-deep.php:100
+msgid "image"
+msgstr ""
+
+#: a-tao-deep.php:101
+msgid "embedded page"
+msgstr ""
+
+#: a-tao-deep.php:102
+msgid "audio or video"
+msgstr ""
+
+#: a-tao-deep.php:103
+msgid "early handshake"
+msgstr ""
+
+#: a-tao-deep.php:104
+msgid "named in a script"
+msgstr ""
+
+#: a-tao-deep.php:117
+msgid "Home"
+msgstr ""
+
+#: a-tao-deep.php:119
+msgid "Latest post"
+msgstr ""
+
+#: a-tao-deep.php:121
+msgid "Another page"
+msgstr ""
+
+#: a-tao-deep.php:129
+msgid "A Tao Deep — Open doors"
+msgstr ""
+
+#: a-tao-deep.php:130 a-tao-deep.php:159 a-tao-deep.php:311
+msgid "Open doors"
+msgstr ""
+
+#: a-tao-deep.php:169 a-tao-deep.php:189
+msgid "Sorry, you are not allowed to do this."
+msgstr ""
+
+#: a-tao-deep.php:245
+msgid "What goes out"
+msgstr ""
+
+#: a-tao-deep.php:247
+msgid "To close it"
+msgstr ""
+
+#. translators: %s: names of pages, e.g. "Home, Latest post".
+#: a-tao-deep.php:259
+msgid "Seen in: %s"
+msgstr ""
+
+#. translators: 1: who called, e.g. "WordPress, Akismet"; 2: how many times; 3: time ago, e.g. "2 hours".
+#: a-tao-deep.php:271
+msgid "Who knocks: %1$s · %2$s time · last %3$s ago"
+msgid_plural "Who knocks: %1$s · %2$s times · last %3$s ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: chapter of the Tao Te Ching.
+#: a-tao-deep.php:317 a-tao-deep.php:472
+msgid "Tao Te Ching, %d"
+msgstr ""
+
+#: a-tao-deep.php:326
+msgid "I have looked. Here is what I saw."
+msgstr ""
+
+#: a-tao-deep.php:328
+msgid "I have looked, but the other page you gave is not on this site, so I left it out."
+msgstr ""
+
+#: a-tao-deep.php:330
+msgid "The watch behind the scenes begins again from now."
+msgstr ""
+
+#: a-tao-deep.php:333
+msgid "Here you can see who your site talks to, outside your own garden."
+msgstr ""
+
+#: a-tao-deep.php:334
+msgid "Every page of your site can open doors to other houses: letters from a font service, a video, a call to a server far away. Each door lets a little of your visitors out. Here you can see them, calmly, one by one."
+msgstr ""
+
+#: a-tao-deep.php:337
+msgid "In the page"
+msgstr ""
+
+#: a-tao-deep.php:338
+msgid "What your visitors’ browsers fetch from elsewhere. I look at your pages from inside your site, as a visitor who is not logged in sees them."
+msgstr ""
+
+#: a-tao-deep.php:343
+msgid "Also look at (optional)"
+msgstr ""
+
+#: a-tao-deep.php:345
+msgid "Look now"
+msgstr ""
+
+#: a-tao-deep.php:347
+msgid "I always look at the home page and the latest post. You can add one more page of this site: write the part of its address after the name of your site, such as /about/ or /contact/, or paste the full address."
+msgstr ""
+
+#: a-tao-deep.php:349
+msgid "The pages most likely to open doors are those with a video, a map, a contact form or comments."
+msgstr ""
+
+#: a-tao-deep.php:354
+msgid "I haven’t looked yet. When you are ready, press “Look now”."
+msgstr ""
+
+#. translators: 1: time ago, e.g. "5 minutes"; 2: names of pages.
+#: a-tao-deep.php:360
+msgid "Last look: %1$s ago, at %2$s."
+msgstr ""
+
+#. translators: 1: name of a page; 2: the reason.
+#: a-tao-deep.php:372
+msgid "I couldn’t look at %1$s: %2$s Site Health may tell you more about the site reaching itself."
+msgstr ""
+
+#: a-tao-deep.php:382
+msgid "No doors open in the page. Everything your visitors receive comes from your own garden."
+msgstr ""
+
+#. translators: %s: number of doors.
+#: a-tao-deep.php:388
+msgid "%s door open"
+msgid_plural "%s doors open"
+msgstr[0] ""
+msgstr[1] ""
+
+#: a-tao-deep.php:403
+msgid "Behind the scenes"
+msgstr ""
+
+#: a-tao-deep.php:404
+msgid "Whom your site calls on its own, without any visitor: updates, spam checks, licences, services."
+msgstr ""
+
+#. translators: %s: a date.
+#: a-tao-deep.php:409
+msgid "Keeping watch since %s."
+msgstr ""
+
+#: a-tao-deep.php:416
+msgid "No calls to the outside yet. I keep watch quietly: come back in a day or two."
+msgstr ""
+
+#. translators: %s: number of addresses.
+#: a-tao-deep.php:422
+msgid "%s address called"
+msgid_plural "%s addresses called"
+msgstr[0] ""
+msgstr[1] ""
+
+#: a-tao-deep.php:435
+msgid "Begin again"
+msgstr ""
+
+#: a-tao-deep.php:440
+msgid "A Tao Deep only looks and tells. It blocks nothing, sends nothing anywhere, and keeps only the names of the houses, never what passes through the doors."
+msgstr ""
+
+#: a-tao-deep.php:452
+msgid "Today’s depth"
+msgstr ""
+
+#: a-tao-deep.php:477
+msgid "I haven’t looked at your pages yet."
+msgstr ""
+
+#: a-tao-deep.php:478
+msgid "Look now ›"
+msgstr ""
+
+#. translators: %s: number of doors.
+#: a-tao-deep.php:485
+msgid "In the page: %s door open"
+msgid_plural "In the page: %s doors open"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of addresses.
+#: a-tao-deep.php:488
+msgid "Behind the scenes: %s address called"
+msgid_plural "Behind the scenes: %s addresses called"
+msgstr[0] ""
+msgstr[1] ""
+
+#: a-tao-deep.php:491
+msgid "See the doors ›"
+msgstr ""
+
+#. translators: %s: name of a service, e.g. YouTube.
+#: includes/doors.php:21
+msgid "%s is loaded into the page before the visitor has chosen to use it."
+msgstr ""
+
+#: includes/doors.php:23
+msgid "Load it only after a click: a plugin such as Embed Privacy does this gently."
+msgstr ""
+
+#. translators: %s: name of a public file service, e.g. jsDelivr.
+#: includes/doors.php:26
+msgid "%s hands out a common file, a script or a style, to your visitors’ browsers."
+msgstr ""
+
+#: includes/doors.php:28
+msgid "Use the copy that comes with WordPress, or keep the file inside your theme or plugin."
+msgstr ""
+
+#: includes/doors.php:30
+msgid "Keep the font files on your own site (many themes have an option for local fonts), or choose a system font."
+msgstr ""
+
+#: includes/doors.php:32
+msgid "This door exists to measure your visitors: of all the doors, it is the one that sees the most."
+msgstr ""
+
+#: includes/doors.php:34
+msgid "Ask yourself if you really need it. If you do, ask for consent first, or choose statistics that stay on your own site."
+msgstr ""
+
+#. translators: %s: name of a service, e.g. hCaptcha.
+#: includes/doors.php:37
+msgid "%s checks that the visitor is a person, from its own servers."
+msgstr ""
+
+#: includes/doors.php:39
+msgid "Load it only on the pages that have a form."
+msgstr ""
+
+#. translators: %s: name of a payment service, e.g. Stripe.
+#: includes/doors.php:42
+msgid "%s is needed to take payments. It is a door worth keeping, where people pay."
+msgstr ""
+
+#: includes/doors.php:44
+msgid "Keep it on the checkout pages; some shop plugins can load it only there."
+msgstr ""
+
+#: includes/doors.php:64
+msgid "Your visitors’ browsers ask Google for the letters of your pages, and Google sees their IP address."
+msgstr ""
+
+#: includes/doors.php:70
+msgid "Your visitors’ browsers fetch the letters of your pages from Adobe."
+msgstr ""
+
+#: includes/doors.php:76
+msgid "A font service that says it keeps no logs, but it is still a door to another house."
+msgstr ""
+
+#: includes/doors.php:82
+msgid "The icons of your pages come from the servers of Font Awesome."
+msgstr ""
+
+#: includes/doors.php:83
+msgid "Keep the icon files inside your theme, or use icons drawn in SVG."
+msgstr ""
+
+#: includes/doors.php:87
+msgid "WordPress emoji"
+msgstr ""
+
+#: includes/doors.php:88
+msgid "Only when a visitor’s device cannot draw an emoji by itself, the browser fetches its picture from WordPress.org."
+msgstr ""
+
+#: includes/doors.php:89
+msgid "Most devices never need it. A small snippet or plugin can turn off the emoji script of WordPress."
+msgstr ""
+
+#: includes/doors.php:94
+msgid "Each avatar beside a comment is fetched from Gravatar, which can learn who is reading which page."
+msgstr ""
+
+#: includes/doors.php:95
+msgid "Turn off “Show Avatars” in Settings › Discussion, or use a plugin that keeps avatars on your own site."
+msgstr ""
+
+#: includes/doors.php:100
+msgid "Images, files or statistics served by WordPress.com through Jetpack."
+msgstr ""
+
+#: includes/doors.php:101
+msgid "Look in the settings of Jetpack: features such as the image CDN and Stats can be turned off one by one."
+msgstr ""
+
+#: includes/doors.php:106
+msgid "Updates, translations and the news of the Dashboard: this door keeps your site healthy."
+msgstr ""
+
+#: includes/doors.php:107
+msgid "Best left open. Updates are part of looking after the garden."
+msgstr ""
+
+#: includes/doors.php:112
+msgid "Every new comment is sent to Akismet to be checked for spam, together with the IP address of its author."
+msgstr ""
+
+#: includes/doors.php:113
+msgid "Say so in your privacy policy. If comments are few, the moderation of WordPress itself may be enough."
+msgstr ""
+
+#: includes/doors.php:160
+msgid "Meta can recognise your visitors while they read, even if they never click."
+msgstr ""
+
+#: includes/doors.php:161
+msgid "If you don’t need it, remove the pixel or the social widget; otherwise ask for consent first."
+msgstr ""
+
+#: includes/doors.php:226
+msgid "Often reCAPTCHA or a map: the page calls Google, and Google sees the visitor."
+msgstr ""
+
+#: includes/doors.php:227
+msgid "If it is reCAPTCHA, load it only on the pages with a form; if it is a map, load it after a click."
+msgstr ""
+
+#: includes/doors.php:244
+msgid "Often a plugin or theme looking for its updates outside WordPress.org."
+msgstr ""
+
+#: includes/doors.php:245
+msgid "Usually harmless. If you don’t recognise it, look at the plugin or theme named beside it."
+msgstr ""
+
+#: includes/doors.php:286
+msgid "Your site, not your visitors, called this address. What it sent depends on the plugin or theme beside it."
+msgstr ""
+
+#: includes/doors.php:287
+msgid "If you don’t need the feature behind it, turn it off or deactivate the plugin."
+msgstr ""
+
+#: includes/doors.php:291
+msgid "Each visitor’s browser contacts this address, which can see their IP address and which page they are reading."
+msgstr ""
+
+#: includes/doors.php:295
+msgid "This address is named inside a script of the page: it is probably called while the page runs."
+msgstr ""
+
+#: includes/doors.php:296
+msgid "Find out which plugin or theme adds the script, and whether you still need it."
+msgstr ""
+
+#: includes/doors.php:302
+msgid "Only an early handshake: the browser greets this address in advance, in case the page needs it."
+msgstr ""
+
+#: includes/doors.php:303
+msgid "If nothing on the page uses this address, the hint can simply be removed."
+msgstr ""
+
+#: includes/doors.php:330
+msgid "Upload the image to your Media Library, so that it comes from your own garden."
+msgstr ""
+
+#. translators: %d: HTTP status code, e.g. 404.
+#: includes/look.php:317
+msgid "The page answered with code %d."
+msgstr ""
+
+#. translators: %s: host name of another site, e.g. example.com.
+#: includes/look.php
+msgid "This address leads to another site (%s), so I did not look at it."
+msgstr ""
+
+#: includes/look.php
+msgid "The page kept sending me elsewhere, so I stopped looking."
+msgstr ""
+
+#. Plugin Name of the plugin
+#: a-tao-deep.php
+msgid "A Tao Deep"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: a-tao-deep.php
+msgid "https://wordpress.org/plugins/a-tao-deep/"
+msgstr ""
+
+#. Description of the plugin
+#: a-tao-deep.php
+msgid "A quiet watch over the doors your site opens to the outside: what your visitors’ browsers fetch from other houses, and whom your site calls on its own. In plain words, with a hint on how to close each door."
+msgstr ""
+
+#. Author of the plugin
+#: a-tao-deep.php
+msgid "Sean Durnin"
+msgstr ""
+
+#. Author URI of the plugin
+#: a-tao-deep.php
+msgid "https://wpkaizen.life/"
+msgstr ""

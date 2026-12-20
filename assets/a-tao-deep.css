@@ -1,0 +1,335 @@
+/*
+ * A Tao Deep – calm doors.
+ * The ink of the day (--a-tao-deep-ink) is set inline, as in A Tao Echo and A Tao Breath.
+ */
+
+@font-face {
+	font-family: "A Tao Deep Cormorant";
+	src: url("fonts/cormorant-garamond-italic.woff2") format("woff2");
+	font-style: italic;
+	font-weight: 500;
+	font-display: swap;
+}
+
+:root {
+	--a-tao-deep-ink: #1d5fb0;
+}
+
+.a-tao-deep,
+.a-tao-deep-today {
+	--a-tao-deep-water: #1f4e5f;
+	--a-tao-deep-paper: #fbf8f1;
+	--a-tao-deep-line: #e4ddcf;
+}
+
+/* The ensō, with a small fish resting in the deep. */
+.a-tao-deep-enso {
+	position: relative;
+	display: inline-block;
+	flex: none;
+	box-sizing: border-box;
+	width: 64px;
+	height: 64px;
+	border: 4px solid var(--a-tao-deep-water);
+	border-top-color: transparent;
+	border-radius: 50%;
+	transform: rotate(-35deg);
+	opacity: 0.88;
+}
+
+.a-tao-deep-enso--painted {
+	border: 0;
+	transform: none;
+	opacity: 1;
+}
+
+.a-tao-deep-enso__fish {
+	position: absolute;
+	left: 50%;
+	bottom: 9px;
+	width: 13px;
+	height: 6px;
+	margin-left: -8px;
+	border-radius: 50%;
+	background: var(--a-tao-deep-ink);
+	transform: rotate(35deg);
+	animation: a-tao-deep-drift 12s ease-in-out infinite;
+}
+
+.a-tao-deep-enso__fish::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	right: -5px;
+	border-top: 3px solid transparent;
+	border-bottom: 3px solid transparent;
+	border-right: 6px solid var(--a-tao-deep-ink);
+}
+
+@keyframes a-tao-deep-drift {
+	0%,
+	100% {
+		translate: -3px 0;
+	}
+	50% {
+		translate: 3px -1px;
+	}
+}
+
+/* The line of the Tao. */
+.a-tao-deep-line {
+	margin: 0.2em 0 0;
+	font-family: "A Tao Deep Cormorant", "Cormorant Garamond", Georgia, serif;
+	font-style: italic;
+	font-weight: 500;
+	font-size: 1.45em;
+	line-height: 1.3;
+	color: var(--a-tao-deep-ink);
+}
+
+.a-tao-deep-line__source {
+	display: block;
+	margin-top: 0.25em;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	font-style: normal;
+	font-size: 0.5em;
+	letter-spacing: 0.04em;
+	color: #646970;
+}
+
+/* The page. */
+.a-tao-deep {
+	max-width: 880px;
+}
+
+.a-tao-deep-header {
+	display: flex;
+	gap: 18px;
+	align-items: center;
+	margin: 18px 0 8px;
+}
+
+.a-tao-deep-header h1 {
+	padding: 0;
+}
+
+.a-tao-deep .wp-header-end {
+	margin: 0 0 4px;
+}
+
+.a-tao-deep-lead {
+	max-width: 46em;
+	margin: 18px 0 4px;
+	font-size: 16px;
+	font-weight: 600;
+	color: var(--a-tao-deep-water);
+}
+
+.a-tao-deep-intro,
+.a-tao-deep-sub {
+	max-width: 46em;
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+.a-tao-deep-section {
+	margin: 28px 0;
+	padding: 20px 24px 8px;
+	border: 1px solid var(--a-tao-deep-line);
+	border-radius: 10px;
+	background: var(--a-tao-deep-paper);
+}
+
+.a-tao-deep-section h2 {
+	margin-top: 0;
+	font-size: 1.4em;
+}
+
+.a-tao-deep-form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 12px;
+	align-items: center;
+	margin: 16px 0;
+}
+
+.a-tao-deep-form .description {
+	flex-basis: 100%;
+	margin: 0;
+}
+
+.a-tao-deep-meta,
+.a-tao-deep-door__seen {
+	color: #50575e;
+}
+
+.a-tao-deep-quiet {
+	font-family: "A Tao Deep Cormorant", "Cormorant Garamond", Georgia, serif;
+	font-style: italic;
+	font-size: 1.3em;
+	color: var(--a-tao-deep-water);
+}
+
+.a-tao-deep-count {
+	font-weight: 600;
+}
+
+.a-tao-deep-doors {
+	margin: 12px 0 18px;
+}
+
+.a-tao-deep-door {
+	margin: 0 0 14px;
+	padding: 14px 18px;
+	border-left: 3px solid var(--a-tao-deep-water);
+	border-radius: 0 8px 8px 0;
+	background: #fff;
+}
+
+.a-tao-deep-door__name {
+	margin: 0 0 6px;
+	font-size: 1.1em;
+}
+
+.a-tao-deep-door__name code {
+	margin-left: 6px;
+	font-size: 12px;
+	font-weight: 400;
+}
+
+.a-tao-deep-door__kinds {
+	margin: 0 0 8px;
+}
+
+.a-tao-deep-chip {
+	display: inline-block;
+	margin: 0 4px 4px 0;
+	padding: 1px 9px;
+	border-radius: 999px;
+	background: #eef3f4;
+	color: var(--a-tao-deep-water);
+	font-size: 12px;
+}
+
+.a-tao-deep-door__words {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	gap: 4px 14px;
+	margin: 0 0 8px;
+}
+
+.a-tao-deep-door__words dt {
+	font-weight: 600;
+}
+
+.a-tao-deep-door__words dd {
+	margin: 0;
+}
+
+.a-tao-deep-door__seen {
+	margin: 0;
+	font-size: 12px;
+}
+
+.a-tao-deep-sample {
+	font-size: 11px;
+	word-break: break-all;
+}
+
+.a-tao-deep-promise {
+	max-width: 46em;
+	font-style: italic;
+	color: #50575e;
+}
+
+/* Today's depth on the Dashboard: the same watercolour paper of the day as Today's echo and Today's breath. */
+#a_tao_deep_today .inside {
+	margin: 0;
+	padding: 0;
+}
+
+.a-tao-deep-today {
+	position: relative;
+	margin: 0;
+	padding: 26px 24px 26px;
+	text-align: center;
+	background-color: #fbfaf7;
+	background-image:
+		radial-gradient(ellipse 60% 70% at 88% 16%, var(--a-tao-deep-pool, #dbe9ec) 0%, transparent 70%),
+		radial-gradient(ellipse 55% 65% at 10% 88%, var(--a-tao-deep-pool, #dbe9ec) 0%, transparent 72%),
+		radial-gradient(ellipse 45% 40% at 50% 50%, rgba(255, 255, 255, 0.55) 0%, transparent 70%);
+	background-color: var(--a-tao-deep-paper, #fbfaf7);
+}
+
+.a-tao-deep-today[data-color="0"] { --a-tao-deep-paper: #fdf1ef; --a-tao-deep-pool: #f9dcd7; } /* Monday, red */
+.a-tao-deep-today[data-color="1"] { --a-tao-deep-paper: #fdf4ea; --a-tao-deep-pool: #f8e2cc; } /* Tuesday, orange */
+.a-tao-deep-today[data-color="2"] { --a-tao-deep-paper: #fdf9e8; --a-tao-deep-pool: #f5ebc2; } /* Wednesday, yellow */
+.a-tao-deep-today[data-color="3"] { --a-tao-deep-paper: #eef8f0; --a-tao-deep-pool: #d6ecdb; } /* Thursday, green */
+.a-tao-deep-today[data-color="4"] { --a-tao-deep-paper: #edf4fc; --a-tao-deep-pool: #d4e4f6; } /* Friday, blue */
+.a-tao-deep-today[data-color="5"] { --a-tao-deep-paper: #f0effb; --a-tao-deep-pool: #dcd8f4; } /* Saturday, indigo */
+.a-tao-deep-today[data-color="6"] { --a-tao-deep-paper: #f7eefa; --a-tao-deep-pool: #e8d5f0; } /* Sunday, violet */
+
+.a-tao-deep-today .a-tao-deep-enso {
+	display: block;
+	margin: 0 auto 14px;
+	transform: none;
+}
+
+.a-tao-deep-today .a-tao-deep-enso:not(.a-tao-deep-enso--painted) {
+	transform: rotate(-35deg);
+}
+
+.a-tao-deep-today .a-tao-deep-enso--painted {
+	width: 84px;
+	height: 84px;
+}
+
+.a-tao-deep-today .a-tao-deep-line {
+	max-width: 30em;
+	margin: 0 auto;
+	font-size: 1.75em;
+	line-height: 1.3;
+}
+
+.a-tao-deep-today .a-tao-deep-line__source {
+	margin-top: 0.6em;
+	font-size: 0.42em;
+}
+
+.a-tao-deep-today__count {
+	margin: 16px 0 4px;
+	font-size: 12px;
+	color: #50575e;
+}
+
+.a-tao-deep-today p:last-child {
+	margin-bottom: 0;
+}
+
+/* Right to left. */
+.rtl .a-tao-deep-door {
+	border-right: 3px solid var(--a-tao-deep-water);
+	border-left: 0;
+	border-radius: 8px 0 0 8px;
+}
+
+.rtl .a-tao-deep-door__name code {
+	margin-right: 6px;
+	margin-left: 0;
+}
+
+@media (max-width: 600px) {
+	.a-tao-deep-door__words {
+		grid-template-columns: 1fr;
+	}
+
+	.a-tao-deep-door__words dd {
+		margin-bottom: 6px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.a-tao-deep-enso__fish {
+		animation: none;
+	}
+}
